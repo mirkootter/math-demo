@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RustMath Demo</title>
+    <link rel="stylesheet" href="/math-demo/main-0eb3c3310a3bfb08.css" integrity="sha384-/b/RQxxr2VE1gfSjiXxb+s8VORzdER/OnfOBWjp0zhvnxCL2lr+X7/jmnIa9ykZm"/>
+  <link rel="modulepreload" href="/math-demo/rustmath-demo-b962e5c75d4b5a8f.js" crossorigin="anonymous" integrity="sha384-YRliWXHFbMw7axfdn8H2iNt/ZMQXJngCjv45vL0Yp6LIb7+Y4HHFOk9isV54vQoD"><link rel="modulepreload" href="/math-demo/snippets/dioxus-web-eae67878b22d6805/inline0.js" crossorigin="anonymous" integrity="sha384-2v8X0XAeO26J0vmoLhIbIeAjVzFnrY9iLhlYJcksTMp7Ip2tbDcoX4vD/hCan7M7"><link rel="modulepreload" href="/math-demo/snippets/dioxus-interpreter-js-20451f6aefec841d/inline0.js" crossorigin="anonymous" integrity="sha384-j0LKwUivj+3TJqebf9mBv6v1Yu2sX+LAJanOVfQAVOZpWTU0+pzzo8XExJBFDUso"><link rel="modulepreload" href="/math-demo/snippets/dioxus-interpreter-js-20451f6aefec841d/src/js/patch_console.js" crossorigin="anonymous" integrity="sha384-r+5veWcnM6yFNXixia5X8SIr1KdMZfaSc4dp0/8fqFpt3s6gK4zUXXSkvHdZ4TmG"><link rel="modulepreload" href="/math-demo/snippets/dioxus-interpreter-js-20451f6aefec841d/src/js/set_attribute.js" crossorigin="anonymous" integrity="sha384-KzHUe16NLJR2eaeVyqeB7zwb1qHGH3sV/aw0aS7V/+IeQwWH6OAnZ9nbGkwEyGzZ"><link rel="modulepreload" href="/math-demo/snippets/dioxus-interpreter-js-20451f6aefec841d/src/js/hydrate.js" crossorigin="anonymous" integrity="sha384-Ocp9HYCb7T7M2KNri/Y2CHx/JgjlahEvu2KUTc/YKyGLB0s0pgNeCaanjX7egjMz"><link rel="preload" href="/math-demo/rustmath-demo-cf6cecced1b21232_bg.wasm" crossorigin="anonymous" integrity="sha384-hC8dke+Ssj5rkbK57xnl2jSFKZueGRur3uSq8W7bw8nGAyphDls0J30I2x5v495C" as="fetch" type="application/wasm"></head>
+  <body>
+    <div id="main"></div>
+  
+<script type="module">
+import init, * as bindings from '/math-demo/rustmath-demo-b962e5c75d4b5a8f.js';
+
+const wasm = await init({ module_or_path: '/math-demo/rustmath-demo-cf6cecced1b21232_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script></body>
+</html>
